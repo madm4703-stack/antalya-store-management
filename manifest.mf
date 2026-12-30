@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: antalya.App
+Class-Path: ../lib/sqlite-jdbc-3.46.1.0.jar ../lib/slf4j-api-2.0.13.jar ../lib/slf4j-nop-2.0.13.jar ../lib/flatlaf-3.5.2.jar
+

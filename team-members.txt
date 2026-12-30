@@ -1,0 +1,11 @@
+ANTALYA - Clothing Store Management System
+Course: Java Programming
+Supervisor: Dr. Mohammed AbdelFattah
+
+TEAM
+
+Built by a team of eight students. Work was split across the project:
+user interface and screens, database and schema, business rules and
+permissions, sales and returns, stock ledger and reporting, tests and packaging.
+
+Names and academic IDs are not published in this repository.
