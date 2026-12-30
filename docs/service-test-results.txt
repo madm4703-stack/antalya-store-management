@@ -1,0 +1,60 @@
+Built dist/ANTALYA.jar. Start with ./run.sh
+PASS 1: Unauthenticated read denied
+PASS 2: Wrong password rejected
+PASS 3: Admin login
+PASS 4: Eight seeded variants
+PASS 5: Demo sale and return update stock
+PASS 6: Seed report reconciles
+PASS 7: Add product and persist opening stock
+PASS 8: Duplicate code rejected
+PASS 9: Duplicate barcode rejected
+PASS 10: Negative opening stock rejected
+PASS 11: Fraction of piastre rejected
+PASS 12: Exact decimal-to-cents conversion
+PASS 13: Sale decrements merged quantity by three
+PASS 14: Duplicate scans consolidate into one invoice line
+PASS 15: Overselling rejected
+PASS 16: Overselling leaves stock unchanged
+PASS 17: Invalid second item aborts checkout
+PASS 18: Failed checkout rolls back earlier stock reservation and invoice
+PASS 19: Empty cart rejected
+PASS 20: Zero sale quantity rejected
+PASS 21: Unknown payment rejected
+PASS 22: Invoice retains name and price snapshot after edit
+PASS 23: Partial return refunds original selling price
+PASS 24: Return restores two units
+PASS 25: Cumulative excess return rejected
+PASS 26: Rejected return leaves stock unchanged
+PASS 27: Final eligible return restores opening balance
+PASS 28: Fully returned line cannot be returned twice
+PASS 29: Zero return quantity rejected
+PASS 30: Positive stock adjustment
+PASS 31: Negative stock adjustment
+PASS 32: Negative stock prevented
+PASS 33: Adjustment reason required
+PASS 34: Inactive product cannot be sold
+PASS 35: Inactive product hidden from active catalog
+PASS 36: Gross minus refunds equals net after full return
+PASS 37: Empty historical day report
+PASS 38: Historical invoice counted on sale date only
+PASS 39: Refund counted on return date
+PASS 40: Admin creates account
+PASS 41: Manager login
+PASS 42: Manager can read reports
+PASS 43: Manager cannot manage users
+PASS 44: Cashier login
+PASS 45: Cashier cannot add products
+PASS 46: Cashier cannot adjust inventory
+PASS 47: Cashier cannot view management reports
+PASS 48: Cashier can sell
+PASS 49: Cashier can process invoice-linked return
+PASS 50: Password change validates current password
+PASS 51: Old password no longer valid
+PASS 52: Changed password authenticates
+PASS 53: Inventory persists across service restart
+PASS 54: Foreign key rejects unknown user
+PASS 55: Every product balance matches full movement ledger
+PASS 56: Foreign key integrity check
+PASS 57: SQLite integrity check
+PASS 58: Password is not stored as plaintext
+RESULT: 58 checks passed. Temporary database: /tmp/antalya-test-1887923701508277986/integration.db

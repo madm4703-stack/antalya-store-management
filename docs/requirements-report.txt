@@ -1,0 +1,5 @@
+reportlab
+Pillow
+pypdf
+arabic-reshaper==3.0.1
+python-bidi==0.6.12

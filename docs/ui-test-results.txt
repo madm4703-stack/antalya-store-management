@@ -1,0 +1,8 @@
+PASS UI 1: Login button authenticates admin
+PASS UI 2: Add-product dialog persists data
+PASS UI 3: Barcode entry adds real cart line
+PASS UI 4: Checkout confirmation decrements stock
+PASS UI 5: Invoice return dialog restores stock
+PASS UI 6: UI sale plus full return leaves net revenue reconciled
+PASS UI 7: Cashier navigation hides administrative pages
+RESULT: 7 Swing integration checks passed. Demo release database untouched.
